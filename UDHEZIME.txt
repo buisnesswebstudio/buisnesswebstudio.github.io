@@ -1,0 +1,17 @@
+BUSINESS WEB STUDIO — PATCH PER LOGON DHE VIDEOT
+
+KJO PAKETE PERMBAN:
+- index.html (metadata e logos dhe video te lidhura si file normale)
+- favicon.png (logo katrore 256x256)
+- sitemap.xml (adresa e re)
+- videos/ (3 MP4 + 3 poster)
+
+SI TA PERDORNI:
+1. Bej nje kopje rezervë te folderit aktual webpage.
+2. Nxirrni kete ZIP direkt brenda folderit webpage, duke lejuar zevendesimin e index.html dhe sitemap.xml.
+3. Mos fshini googled08ce6e0ce82dcfb.html.
+4. Ne VS Code verifikoni qe struktura videos/ eshte ne te njejtin nivel me index.html.
+5. Testoni website-in lokalisht dhe pastaj publikoni me git add, commit dhe push.
+
+DIZAJNI DHE TEKSTET E FAQES NUK JANE RIDIZAJNUAR.
+Videot u nxorren nga data-URI inline dhe u vendosen si skedare MP4 te vecante, me poster dhe fallback controls per telefonat.
